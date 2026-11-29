@@ -1,0 +1,6 @@
+# MiTV-AXFR2 (Android TV 11, Amlogic). Personalised batch. Undo: TV_HOST=<tv ip> tools/restore.sh <this file>
+# batch 3: Xiaomi background services
+com.xiaomi.mitv.tvmanager
+com.xiaomo.tv.milegal
+com.mitv.toolhouse
+com.mitv.overseaservice

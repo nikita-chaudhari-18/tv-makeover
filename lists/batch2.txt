@@ -1,0 +1,8 @@
+# MiTV-AXFR2 (Android TV 11, Amlogic). Personalised batch. Undo: TV_HOST=<tv ip> tools/restore.sh <this file>
+# batch 2: PatchWall, sponsored rows, auto-installs
+com.mitv.tvhome.atv
+com.xm.webcontent
+com.mitv.tvhome.michannel
+com.mitv.tvhome.oemtab
+com.mitv.tvhome.mitvplus
+android.autoinstalls.config.xioami.dangal

@@ -1,0 +1,21 @@
+# Re-apply after an app update re-enables something. TV_HOST=<tv ip> tools/disable.sh work/reapply.txt  (already-disabled packages are left alone)
+com.mitv.tvhome.atv
+com.xm.webcontent
+com.mitv.tvhome.michannel
+com.mitv.tvhome.oemtab
+com.mitv.tvhome.mitvplus
+android.autoinstalls.config.xioami.dangal
+com.miui.tv.analytics
+com.xiaomi.statistic
+com.google.android.tungsten.setupwraith
+com.xiaomi.mimusic2
+com.google.android.videos
+com.google.android.youtube.tvmusic
+com.xiaomi.mitv.manualhelp
+com.google.android.play.games
+com.xiaomi.mitv.smartshare
+com.xiaomi.wfdsinkhelperservice
+com.xiaomi.mitv.tvmanager
+com.xiaomo.tv.milegal
+com.mitv.toolhouse
+com.mitv.overseaservice

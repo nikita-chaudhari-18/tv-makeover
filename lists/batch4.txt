@@ -1,0 +1,9 @@
+# MiTV-AXFR2 (Android TV 11, Amlogic). Personalised batch. Undo: TV_HOST=<tv ip> tools/restore.sh <this file>
+# batch 4: preloaded apps + personal choices (kept: Netflix, Prime, Hotstar, SonyLIV, JioTV, voice assistant, Chromecast, updates)
+com.xiaomi.mimusic2
+com.google.android.videos
+com.google.android.youtube.tvmusic
+com.xiaomi.mitv.manualhelp
+com.google.android.play.games
+com.xiaomi.mitv.smartshare
+com.xiaomi.wfdsinkhelperservice

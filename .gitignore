@@ -1,0 +1,17 @@
+# Allow-list: ignore everything, then name what may be committed.
+*
+!.gitignore
+!README.md
+!LICENSE
+!THIRD-PARTY-NOTICES.md
+!docs/
+!docs/WHAT-I-DID.md
+!docs/home.png
+!lists/
+!lists/*.txt
+!theme/
+!theme/home-config.json
+!make_home_theme.py
+!make_screensaver_photos.py
+!detect_faces.swift
+!rebuild_photos.sh

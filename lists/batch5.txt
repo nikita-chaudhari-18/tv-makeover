@@ -1,0 +1,2 @@
+# batch 5: setup wizard (claims Home after stock launcher is disabled; does not own saved Wi-Fi on this TV)
+com.google.android.tungsten.setupwraith
