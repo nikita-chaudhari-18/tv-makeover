@@ -1,4 +1,4 @@
-import Nikita
+import Foundation
 import Vision
 import AppKit
 
